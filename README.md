@@ -50,7 +50,6 @@ My goal is to continue developing my skills in networking, system administration
 <div>
   <img src="https://img.shields.io/badge/CompTIA_Security%2B-FF0000?style=for-the-badge&logo=CompTIA&logoColor=white" />
   <img src="https://img.shields.io/badge/CompTIA_Network%2B-007ACC?style=for-the-badge&logo=CompTIA&logoColor=white" />
-  <img src="https://img.shields.io/badge/Microsoft_Power_Platform_Fundamentals-742774?style=for-the-badge&logo=microsoft&logoColor=white" />
 </div>
 
 ## Projects
