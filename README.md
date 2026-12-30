@@ -1,5 +1,5 @@
 
-# Hello, I'm Joshua Montesdeoca 👋
+# Hello, I'm Joshua Montesdeoca 
 
 <a href="https://www.linkedin.com/in/joshua-montesdeoca/">
   <img src="https://img.shields.io/badge/LinkedIn-0072b1?style=for-the-badge&logo=linkedin&logoColor=white" />
